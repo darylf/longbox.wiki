@@ -1,5 +1,3 @@
-# Design Document
-
 The goal of the site is to let users track their comic book and graphic novel library, reading history, upcoming purchases, tag interesting/favourite stories, etc.
 
 ## Similar works
